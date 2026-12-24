@@ -23,6 +23,10 @@ updates:
       - 'developer-experience'
     commit-message:
       prefix: '[noissue] - '
+    ignore:
+      # vue-tsc and typescript-eslint do not support TypeScript 7
+      - dependency-name: 'typescript'
+        versions: ['7.x']
     groups:
       npm-minor-patch:
         update-types: ['minor', 'patch']
