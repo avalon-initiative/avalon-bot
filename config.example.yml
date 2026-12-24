@@ -9,6 +9,11 @@ allowedRoleIds:
 
 # Options shown in the repository dropdown (max 25).
 repositories:
+  - { key: pyn, name: Pyn, repo: avalon-initiative/pyn }
+  - { key: pyn-web, name: Pyn Web, repo: avalon-initiative/pyn-web }
+  - { key: pyn-extensions, name: Pyn Extensions, repo: avalon-initiative/pyn-extensions }
+  - { key: pyn-common-ui, name: Pyn Common UI, repo: avalon-initiative/pyn-common-ui }
+  - { key: pyn-docs, name: Pyn Docs, repo: avalon-initiative/pyn-docs }
   - { key: protocol, name: Avalon Protocol, repo: avalon-initiative/avalon-protocol }
   - { key: sdks, name: Avalon SDKs, repo: avalon-initiative/avalon-sdks }
   - { key: hub, name: Avalon Hub, repo: avalon-initiative/avalon-hub }
